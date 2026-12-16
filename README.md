@@ -30,5 +30,19 @@ Add to `opencode.json`, preserving any existing plugin entries:
 In CodeNomad, open **Plugins**, add that same Git source, and choose the
 Global or Project scope. OpenCode reloads the configuration automatically.
 
+### ChatGPT sign-in
+
+With a ChatGPT plan, OpenCode (since v2.2.0) caps these models at 272k input
+(500k from GPT-6.1 Sol; Astra stays at 272k) to match Codex, and that cap
+applies after this plugin. Disable it in `plugins` too:
+
+```json
+"plugins": [
+  "git+https://github.com/NeuralNomadsAI/opencode-gpt6-long-context.git",
+  "-opencode.provider.openai-context-caps"
+]
+```
+
+Larger requests use more of your ChatGPT plan.
 Disable from the Plugins page, or append `"-gpt6-long-context"` after its
 source in `plugins`.
