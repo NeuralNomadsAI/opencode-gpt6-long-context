@@ -1,0 +1,24 @@
+{
+  "name": "@neuralnomads/opencode-gpt6-long-context",
+  "version": "0.1.0",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NeuralNomadsAI/opencode-gpt6-long-context.git"
+  },
+  "description": "Use the full 1M-token context of OpenAI GPT-6 models in OpenCode V2.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": ["index.mjs", "LICENSE", "README.md"],
+  "peerDependencies": {
+    "@opencode/plugin": ">=2.3.0"
+  },
+  "peerDependenciesMeta": {
+    "@opencode/plugin": {
+      "optional": true
+    }
+  }
+}
