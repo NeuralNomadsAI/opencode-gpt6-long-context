@@ -10,7 +10,9 @@ For every `openai` model whose ID starts with `gpt-6`, it sets:
 | Input | 1,000,000 |
 | Output | 128,000 |
 
-OpenCode compacts at its input limit minus a 10% reserve, so around 900k\ntokens, still below the 922k input OpenAI accepts. Other providers and models\nare left unchanged.
+OpenCode compacts at its input limit minus a 10% reserve, so around 900k
+tokens, still below the 922k input OpenAI accepts. Other providers and models
+are left unchanged.
 
 ## Install
 
