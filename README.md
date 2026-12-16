@@ -1,16 +1,16 @@
 # OpenCode GPT-6 long context
 
-Lets OpenCode use the full 1M-token context of OpenAI's GPT-6 models.
+Lets OpenCode fill about 900k tokens of OpenAI's GPT-6 context before compacting.
 
 For every `openai` model whose ID starts with `gpt-6`, it sets:
 
 | Limit | Tokens |
 | --- | --- |
-| Context | 1,000,000 |
-| Input | 872,000 |
+| Context | 1,050,000 |
+| Input | 1,000,000 |
 | Output | 128,000 |
 
-Other providers and models are left unchanged.
+OpenCode compacts at its input limit minus a 10% reserve, so around 900k\ntokens, still below the 922k input OpenAI accepts. Other providers and models\nare left unchanged.
 
 ## Install
 

@@ -1,4 +1,5 @@
-// OpenAI's GPT-6 models accept a 1M-token context; raise OpenCode's limits to match.
+// OpenCode compacts at its input limit minus a 10% reserve: a 1M input limit compacts around 900k tokens, still below
+// the 922k input OpenAI accepts for GPT-6 models (context 1.05M, output 128k).
 export default {
   id: "gpt6-long-context",
 
@@ -8,8 +9,8 @@ export default {
         if (!model.id.startsWith("gpt-6")) continue
 
         editor.update(model.providerID, model.id, (draft) => {
-          draft.limit.context = 1_000_000
-          draft.limit.input = 872_000
+          draft.limit.context = 1_050_000
+          draft.limit.input = 1_000_000
           draft.limit.output = 128_000
         })
       }
